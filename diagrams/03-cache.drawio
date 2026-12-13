@@ -7,10 +7,10 @@
         <mxCell id="pymongo-api" value="pymongo-api" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;">
           <mxGeometry as="geometry" x="105" y="385" width="180" height="60" />
         </mxCell>
-        <mxCell id="redis" value="redis" vertex="1" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;">
+        <mxCell id="redis" value="redis" vertex="1" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;strokeColor=#24834A;fillColor=#D9F4DF;">
           <mxGeometry as="geometry" x="450" y="375" width="80" height="80" />
         </mxCell>
-        <mxCell id="pymongo-api_redis" source="pymongo-api" target="redis" parent="1" edge="1" style="endArrow=classic;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+        <mxCell id="pymongo-api_redis" source="pymongo-api" target="redis" parent="1" edge="1" style="endArrow=classic;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#24834A;strokeWidth=1.5;fontColor=#176236;">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
         <mxCell id="mongos-1" value="mongos-1" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;">
@@ -102,6 +102,9 @@
         </mxCell>
         <mxCell id="rs2_cfgRS" source="rs2" target="cfgRS" parent="1" edge="1" style="endArrow=classic;html=1;exitX=0.5;exitY=0;entryX=0.5;entryY=1;">
           <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="change-legend" value="Зелёным выделены новые компоненты и связи" vertex="1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontColor=#176236;fontSize=12;spacing=5;">
+          <mxGeometry as="geometry" x="105" y="750" width="360" height="30" />
         </mxCell>
       </root>
     </mxGraphModel>

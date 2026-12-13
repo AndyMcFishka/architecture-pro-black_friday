@@ -284,93 +284,93 @@
         <mxCell id="note" value="Сплошные линии — запросы и связи MongoDB&lt;br&gt;Пунктир — DNS, проверки и обмен с Consul&lt;br&gt;Общая линия RPC объединяет связи пяти агентов" vertex="1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=12;spacing=5;">
           <mxGeometry as="geometry" x="1965" y="998" width="380" height="70" />
         </mxCell>
-        <mxCell id="origin" value="Object Storage (S3)&lt;br&gt;Origin" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;">
+        <mxCell id="origin" value="Object Storage (S3)&lt;br&gt;Origin" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#24834A;fillColor=#D9F4DF;">
           <mxGeometry as="geometry" x="30" y="385" width="145" height="60" />
         </mxCell>
-        <mxCell id="geodns" value="GeoDNS&lt;br&gt;static.shop.ru" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;">
+        <mxCell id="geodns" value="GeoDNS&lt;br&gt;static.shop.ru" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#24834A;fillColor=#D9F4DF;">
           <mxGeometry as="geometry" x="420" y="850" width="200" height="60" />
         </mxCell>
-        <mxCell id="users-1" value="Пользователи&lt;br&gt;Москва" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;">
+        <mxCell id="users-1" value="Пользователи&lt;br&gt;Москва" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#24834A;fillColor=#D9F4DF;">
           <mxGeometry as="geometry" x="620" y="121" width="120" height="60" />
         </mxCell>
-        <mxCell id="cdn-edge-1" value="CDN Edge&lt;br&gt;Москва" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;">
+        <mxCell id="cdn-edge-1" value="CDN Edge&lt;br&gt;Москва" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#24834A;fillColor=#D9F4DF;">
           <mxGeometry as="geometry" x="300" y="121" width="120" height="60" />
         </mxCell>
-        <mxCell id="users-1_cdn-edge-1" source="users-1" target="cdn-edge-1" value="HTTPS · static.shop.ru" parent="1" edge="1" style="endArrow=classic;html=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;labelBackgroundColor=#ffffff;fontSize=11;">
+        <mxCell id="users-1_cdn-edge-1" source="users-1" target="cdn-edge-1" value="HTTPS · static.shop.ru" parent="1" edge="1" style="endArrow=classic;html=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;labelBackgroundColor=#ffffff;fontSize=11;strokeColor=#24834A;strokeWidth=1.5;fontColor=#176236;">
           <mxGeometry as="geometry" relative="1" y="-13" />
         </mxCell>
-        <mxCell id="users-1_nlb" source="users-1" target="nlb" value="HTTPS · api.shop.ru" parent="1" edge="1" style="endArrow=classic;html=1;exitX=1;exitY=0.5;entryX=0.5;entryY=0;labelBackgroundColor=#ffffff;fontSize=11;">
+        <mxCell id="users-1_nlb" source="users-1" target="nlb" value="HTTPS · api.shop.ru" parent="1" edge="1" style="endArrow=classic;html=1;exitX=1;exitY=0.5;entryX=0.5;entryY=0;labelBackgroundColor=#ffffff;fontSize=11;strokeColor=#24834A;strokeWidth=1.5;fontColor=#176236;">
           <mxGeometry as="geometry" relative="1" y="46" />
         </mxCell>
-        <mxCell id="cdn-edge-1_origin" source="cdn-edge-1" target="origin" value="GET · Cache Miss" parent="1" edge="1" style="endArrow=classic;html=1;exitX=0;exitY=0.5;entryX=0.5;entryY=0;labelBackgroundColor=#ffffff;fontSize=11;">
+        <mxCell id="cdn-edge-1_origin" source="cdn-edge-1" target="origin" value="GET · Cache Miss" parent="1" edge="1" style="endArrow=classic;html=1;exitX=0;exitY=0.5;entryX=0.5;entryY=0;labelBackgroundColor=#ffffff;fontSize=11;strokeColor=#24834A;strokeWidth=1.5;fontColor=#176236;">
           <mxGeometry as="geometry" relative="1" y="-44" />
         </mxCell>
-        <mxCell id="users-1_geodns" source="users-1" target="geodns" value="" parent="1" edge="1" style="endArrow=classic;html=1;exitX=0;exitY=0.85;entryX=0.85;entryY=0;dashed=1;dashPattern=2 2;">
+        <mxCell id="users-1_geodns" source="users-1" target="geodns" value="" parent="1" edge="1" style="endArrow=classic;html=1;exitX=0;exitY=0.85;entryX=0.85;entryY=0;dashed=1;dashPattern=2 2;strokeColor=#24834A;strokeWidth=1.5;fontColor=#176236;">
           <mxGeometry as="geometry" relative="1" y="0">
             <Array as="points">
               <mxPoint x="590" y="172" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="geodns_cdn-edge-1" source="geodns" target="cdn-edge-1" value="" parent="1" edge="1" style="endArrow=classic;html=1;exitX=0.15;exitY=0;entryX=1;entryY=0.85;dashed=1;dashPattern=2 2;">
+        <mxCell id="geodns_cdn-edge-1" source="geodns" target="cdn-edge-1" value="" parent="1" edge="1" style="endArrow=classic;html=1;exitX=0.15;exitY=0;entryX=1;entryY=0.85;dashed=1;dashPattern=2 2;strokeColor=#24834A;strokeWidth=1.5;fontColor=#176236;">
           <mxGeometry as="geometry" relative="1" y="0">
             <Array as="points">
               <mxPoint x="450" y="172" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="users-2" value="Пользователи&lt;br&gt;Екатеринбург" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;">
+        <mxCell id="users-2" value="Пользователи&lt;br&gt;Екатеринбург" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#24834A;fillColor=#D9F4DF;">
           <mxGeometry as="geometry" x="620" y="385" width="120" height="60" />
         </mxCell>
-        <mxCell id="cdn-edge-2" value="CDN Edge&lt;br&gt;Екатеринбург" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;">
+        <mxCell id="cdn-edge-2" value="CDN Edge&lt;br&gt;Екатеринбург" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#24834A;fillColor=#D9F4DF;">
           <mxGeometry as="geometry" x="300" y="385" width="120" height="60" />
         </mxCell>
-        <mxCell id="users-2_cdn-edge-2" source="users-2" target="cdn-edge-2" value="HTTPS · static.shop.ru" parent="1" edge="1" style="endArrow=classic;html=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;labelBackgroundColor=#ffffff;fontSize=11;">
+        <mxCell id="users-2_cdn-edge-2" source="users-2" target="cdn-edge-2" value="HTTPS · static.shop.ru" parent="1" edge="1" style="endArrow=classic;html=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;labelBackgroundColor=#ffffff;fontSize=11;strokeColor=#24834A;strokeWidth=1.5;fontColor=#176236;">
           <mxGeometry as="geometry" relative="1" y="-13" />
         </mxCell>
-        <mxCell id="users-2_nlb" source="users-2" target="nlb" value="HTTPS · api.shop.ru" parent="1" edge="1" style="endArrow=classic;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;labelBackgroundColor=#ffffff;fontSize=11;">
+        <mxCell id="users-2_nlb" source="users-2" target="nlb" value="HTTPS · api.shop.ru" parent="1" edge="1" style="endArrow=classic;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;labelBackgroundColor=#ffffff;fontSize=11;strokeColor=#24834A;strokeWidth=1.5;fontColor=#176236;">
           <mxGeometry as="geometry" relative="1" y="14" />
         </mxCell>
-        <mxCell id="cdn-edge-2_origin" source="cdn-edge-2" target="origin" value="GET · Cache Miss" parent="1" edge="1" style="endArrow=classic;html=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;labelBackgroundColor=#ffffff;fontSize=11;">
+        <mxCell id="cdn-edge-2_origin" source="cdn-edge-2" target="origin" value="GET · Cache Miss" parent="1" edge="1" style="endArrow=classic;html=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;labelBackgroundColor=#ffffff;fontSize=11;strokeColor=#24834A;strokeWidth=1.5;fontColor=#176236;">
           <mxGeometry as="geometry" relative="1" y="-14" />
         </mxCell>
-        <mxCell id="users-2_geodns" source="users-2" target="geodns" value="" parent="1" edge="1" style="endArrow=classic;html=1;exitX=0;exitY=0.85;entryX=0.85;entryY=0;dashed=1;dashPattern=2 2;">
+        <mxCell id="users-2_geodns" source="users-2" target="geodns" value="" parent="1" edge="1" style="endArrow=classic;html=1;exitX=0;exitY=0.85;entryX=0.85;entryY=0;dashed=1;dashPattern=2 2;strokeColor=#24834A;strokeWidth=1.5;fontColor=#176236;">
           <mxGeometry as="geometry" relative="1" y="0">
             <Array as="points">
               <mxPoint x="590" y="436" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="geodns_cdn-edge-2" source="geodns" target="cdn-edge-2" value="" parent="1" edge="1" style="endArrow=classic;html=1;exitX=0.15;exitY=0;entryX=1;entryY=0.85;dashed=1;dashPattern=2 2;">
+        <mxCell id="geodns_cdn-edge-2" source="geodns" target="cdn-edge-2" value="" parent="1" edge="1" style="endArrow=classic;html=1;exitX=0.15;exitY=0;entryX=1;entryY=0.85;dashed=1;dashPattern=2 2;strokeColor=#24834A;strokeWidth=1.5;fontColor=#176236;">
           <mxGeometry as="geometry" relative="1" y="0">
             <Array as="points">
               <mxPoint x="450" y="436" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="users-3" value="Пользователи&lt;br&gt;Владивосток" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;">
+        <mxCell id="users-3" value="Пользователи&lt;br&gt;Владивосток" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#24834A;fillColor=#D9F4DF;">
           <mxGeometry as="geometry" x="620" y="649" width="120" height="60" />
         </mxCell>
-        <mxCell id="cdn-edge-3" value="CDN Edge&lt;br&gt;Владивосток" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;">
+        <mxCell id="cdn-edge-3" value="CDN Edge&lt;br&gt;Владивосток" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#24834A;fillColor=#D9F4DF;">
           <mxGeometry as="geometry" x="300" y="649" width="120" height="60" />
         </mxCell>
-        <mxCell id="users-3_cdn-edge-3" source="users-3" target="cdn-edge-3" value="HTTPS · static.shop.ru" parent="1" edge="1" style="endArrow=classic;html=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;labelBackgroundColor=#ffffff;fontSize=11;">
+        <mxCell id="users-3_cdn-edge-3" source="users-3" target="cdn-edge-3" value="HTTPS · static.shop.ru" parent="1" edge="1" style="endArrow=classic;html=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;labelBackgroundColor=#ffffff;fontSize=11;strokeColor=#24834A;strokeWidth=1.5;fontColor=#176236;">
           <mxGeometry as="geometry" relative="1" y="-13" />
         </mxCell>
-        <mxCell id="users-3_nlb" source="users-3" target="nlb" value="HTTPS · api.shop.ru" parent="1" edge="1" style="endArrow=classic;html=1;exitX=1;exitY=0.5;entryX=0.5;entryY=1;labelBackgroundColor=#ffffff;fontSize=11;">
+        <mxCell id="users-3_nlb" source="users-3" target="nlb" value="HTTPS · api.shop.ru" parent="1" edge="1" style="endArrow=classic;html=1;exitX=1;exitY=0.5;entryX=0.5;entryY=1;labelBackgroundColor=#ffffff;fontSize=11;strokeColor=#24834A;strokeWidth=1.5;fontColor=#176236;">
           <mxGeometry as="geometry" relative="1" y="-46" />
         </mxCell>
-        <mxCell id="cdn-edge-3_origin" source="cdn-edge-3" target="origin" value="GET · Cache Miss" parent="1" edge="1" style="endArrow=classic;html=1;exitX=0;exitY=0.5;entryX=0.5;entryY=1;labelBackgroundColor=#ffffff;fontSize=11;">
+        <mxCell id="cdn-edge-3_origin" source="cdn-edge-3" target="origin" value="GET · Cache Miss" parent="1" edge="1" style="endArrow=classic;html=1;exitX=0;exitY=0.5;entryX=0.5;entryY=1;labelBackgroundColor=#ffffff;fontSize=11;strokeColor=#24834A;strokeWidth=1.5;fontColor=#176236;">
           <mxGeometry as="geometry" relative="1" y="44" />
         </mxCell>
-        <mxCell id="users-3_geodns" source="users-3" target="geodns" value="" parent="1" edge="1" style="endArrow=classic;html=1;exitX=0;exitY=0.85;entryX=0.85;entryY=0;dashed=1;dashPattern=2 2;">
+        <mxCell id="users-3_geodns" source="users-3" target="geodns" value="" parent="1" edge="1" style="endArrow=classic;html=1;exitX=0;exitY=0.85;entryX=0.85;entryY=0;dashed=1;dashPattern=2 2;strokeColor=#24834A;strokeWidth=1.5;fontColor=#176236;">
           <mxGeometry as="geometry" relative="1" y="0">
             <Array as="points">
               <mxPoint x="590" y="700" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="geodns_cdn-edge-3" source="geodns" target="cdn-edge-3" value="" parent="1" edge="1" style="endArrow=classic;html=1;exitX=0.15;exitY=0;entryX=1;entryY=0.85;dashed=1;dashPattern=2 2;">
+        <mxCell id="geodns_cdn-edge-3" source="geodns" target="cdn-edge-3" value="" parent="1" edge="1" style="endArrow=classic;html=1;exitX=0.15;exitY=0;entryX=1;entryY=0.85;dashed=1;dashPattern=2 2;strokeColor=#24834A;strokeWidth=1.5;fontColor=#176236;">
           <mxGeometry as="geometry" relative="1" y="0">
             <Array as="points">
               <mxPoint x="450" y="700" />
@@ -385,6 +385,9 @@
         </mxCell>
         <mxCell id="cdn-note" value="GeoDNS возвращает адрес ближайшего доступного узла CDN.&lt;br&gt;Cache Hit — ответ из кеша узла.&lt;br&gt;Cache Miss — узел получает файл из Origin и кеширует его." vertex="1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=12;spacing=5;">
           <mxGeometry as="geometry" x="330" y="998" width="440" height="70" />
+        </mxCell>
+        <mxCell id="change-legend" value="Зелёным выделены новые компоненты и связи" vertex="1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontColor=#176236;fontSize=12;spacing=5;">
+          <mxGeometry as="geometry" x="1965" y="1064" width="360" height="30" />
         </mxCell>
       </root>
     </mxGraphModel>
