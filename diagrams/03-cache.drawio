@@ -5,28 +5,28 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="pymongo-api" value="pymongo-api" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;">
-          <mxGeometry as="geometry" x="90" y="380" width="120" height="60" />
+          <mxGeometry as="geometry" x="105" y="385" width="180" height="60" />
         </mxCell>
         <mxCell id="redis" value="redis" vertex="1" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;">
-          <mxGeometry as="geometry" x="110" y="190" width="80" height="80" />
+          <mxGeometry as="geometry" x="450" y="375" width="80" height="80" />
         </mxCell>
-        <mxCell id="pymongo-api_redis" source="pymongo-api" target="redis" parent="1" edge="1" style="endArrow=classic;html=1;exitX=0.5;exitY=0;entryX=0.5;entryY=1;">
+        <mxCell id="pymongo-api_redis" source="pymongo-api" target="redis" parent="1" edge="1" style="endArrow=classic;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
         <mxCell id="mongos-1" value="mongos-1" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;">
-          <mxGeometry as="geometry" x="360" y="220" width="110" height="60" />
+          <mxGeometry as="geometry" x="435" y="170" width="110" height="60" />
         </mxCell>
         <mxCell id="pymongo-api_mongos-1" source="pymongo-api" target="mongos-1" parent="1" edge="1" style="endArrow=classic;html=1;exitX=1;exitY=0.25;entryX=0;entryY=0.5;">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
         <mxCell id="mongos-2" value="mongos-2" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;">
-          <mxGeometry as="geometry" x="360" y="540" width="110" height="60" />
+          <mxGeometry as="geometry" x="435" y="600" width="110" height="60" />
         </mxCell>
         <mxCell id="pymongo-api_mongos-2" source="pymongo-api" target="mongos-2" parent="1" edge="1" style="endArrow=classic;html=1;exitX=1;exitY=0.75;entryX=0;entryY=0.5;">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
         <mxCell id="rs1" value="rs1" vertex="1" parent="1" style="rounded=0;dashed=1;fillColor=none;verticalAlign=top;align=left;spacingLeft=6;spacingTop=4;html=1;">
-          <mxGeometry as="geometry" x="670" y="30" width="370" height="220" />
+          <mxGeometry as="geometry" x="690" y="30" width="370" height="220" />
         </mxCell>
         <mxCell id="shard1-1" value="shard1-1" vertex="1" parent="rs1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;">
           <mxGeometry as="geometry" x="30" y="75" width="100" height="70" />
@@ -50,7 +50,7 @@
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
         <mxCell id="cfgRS" value="cfgRS" vertex="1" parent="1" style="rounded=0;dashed=1;fillColor=none;verticalAlign=top;align=left;spacingLeft=6;spacingTop=4;html=1;">
-          <mxGeometry as="geometry" x="670" y="300" width="370" height="220" />
+          <mxGeometry as="geometry" x="690" y="305" width="370" height="220" />
         </mxCell>
         <mxCell id="configSrv-1" value="configSrv-1" vertex="1" parent="cfgRS" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;">
           <mxGeometry as="geometry" x="30" y="75" width="100" height="70" />
@@ -74,7 +74,7 @@
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
         <mxCell id="rs2" value="rs2" vertex="1" parent="1" style="rounded=0;dashed=1;fillColor=none;verticalAlign=top;align=left;spacingLeft=6;spacingTop=4;html=1;">
-          <mxGeometry as="geometry" x="670" y="570" width="370" height="220" />
+          <mxGeometry as="geometry" x="690" y="580" width="370" height="220" />
         </mxCell>
         <mxCell id="shard2-1" value="shard2-1" vertex="1" parent="rs2" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;">
           <mxGeometry as="geometry" x="30" y="75" width="100" height="70" />
