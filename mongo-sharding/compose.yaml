@@ -1,0 +1,69 @@
+name: mongo-sharding
+
+services:
+  pymongo-api:
+    image: kazhem/pymongo_api:1.0.0
+    platform: linux/amd64
+    volumes:
+      - ./api_app/app.py:/app/app.py:ro
+    ports:
+      - "8080:8080"
+    environment:
+      MONGODB_URL: mongodb://mongos-1:27017,mongos-2:27017
+      MONGODB_DATABASE_NAME: somedb
+    depends_on:
+      - mongos-1
+      - mongos-2
+
+  mongos-1:
+    image: mongo:7.0.16
+    command: mongos --configdb cfgRS/configSrv-1:27019,configSrv-2:27019,configSrv-3:27019 --bind_ip_all
+    depends_on:
+      - configSrv-1
+      - configSrv-2
+      - configSrv-3
+
+  mongos-2:
+    image: mongo:7.0.16
+    command: mongos --configdb cfgRS/configSrv-1:27019,configSrv-2:27019,configSrv-3:27019 --bind_ip_all
+    depends_on:
+      - configSrv-1
+      - configSrv-2
+      - configSrv-3
+
+  configSrv-1:
+    image: mongo:7.0.16
+    command: mongod --configsvr --replSet cfgRS --bind_ip_all
+    volumes:
+      - config1:/data/configdb
+
+  configSrv-2:
+    image: mongo:7.0.16
+    command: mongod --configsvr --replSet cfgRS --bind_ip_all
+    volumes:
+      - config2:/data/configdb
+
+  configSrv-3:
+    image: mongo:7.0.16
+    command: mongod --configsvr --replSet cfgRS --bind_ip_all
+    volumes:
+      - config3:/data/configdb
+
+  shard1-1:
+    image: mongo:7.0.16
+    command: mongod --shardsvr --replSet rs1 --bind_ip_all
+    volumes:
+      - shard1:/data/db
+
+  shard2-1:
+    image: mongo:7.0.16
+    command: mongod --shardsvr --replSet rs2 --bind_ip_all
+    volumes:
+      - shard2:/data/db
+
+volumes:
+  config1:
+  config2:
+  config3:
+  shard1:
+  shard2:
