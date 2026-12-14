@@ -2,6 +2,8 @@
 
 **[Итоговая схема архитектуры](diagrams/05-cdn.drawio)**
 
+[Задания 7–10. Архитектурные решения по MongoDB и Cassandra](architecture.md)
+
 Для проверки заданий 2, 3 и 4 запустите [sharding-repl-cache](sharding-repl-cache/). В стенде один экземпляр API, Redis и кластер MongoDB. Балансировка, Consul и CDN показаны только на схемах. Корневой `compose.yaml` запускает исходный проект.
 
 | Задание | Решение |
